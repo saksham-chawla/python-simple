@@ -5,7 +5,7 @@ import re
 
 def calculate_sum(a,b):
     x=a+b
-    return x
+    return x.
 
 def process_data( data ):
     result=[]
